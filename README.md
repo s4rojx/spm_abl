@@ -4,7 +4,7 @@
 
 1. **Python 3.8+** (required to run helper validation scripts and environment tools).
 2. **Atlassian Jira MCP Server** (installed and running in your agent/assistant framework).
-3. **Codex CLI** (optional, required if running through automated shell commands).
+3. **Codex CLI** (optional, required if running through automated shell commands) .
 
 ---
 
